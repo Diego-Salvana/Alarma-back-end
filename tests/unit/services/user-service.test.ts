@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/consistent-type-assertions */
-import { House, LoginResponse, ProfileResponse, Purpose, Register, State, User, type EmailSender, type IUserDataAccess } from '../../src/interfaces';
-import { HouseDataAccess } from '../../src/database/access/mongodb/house';
-import { UserService } from '../../src/services';
-import { encrypt, verifyPass } from '../../src/utils';
+import { House, LoginResponse, ProfileResponse, Purpose, Register, State, User, type EmailSender, type IUserDataAccess } from '../../../src/interfaces';
+import { HouseDataAccess } from '../../../src/database/access/mongodb/house';
+import { UserService } from '../../../src/services';
+import { encrypt, verifyPass } from '../../../src/utils';
 
 describe('User Service', () => {
   let userDataAccess: jest.Mocked<IUserDataAccess>;

@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/dot-notation */
 import { MqttClient } from 'mqtt';
-import { HouseAction, WarningType } from '../../src/interfaces';
-import { extractSensors, MosquittoAccess, MosquittoEventDispatcher } from '../../src/mqtt';
+import { HouseAction, WarningType } from '../../../src/interfaces';
+import { extractSensors, MosquittoAccess, MosquittoEventDispatcher } from '../../../src/mqtt';
 
 jest.mock('mqtt', () => ({
   connect: jest.fn(() => ({

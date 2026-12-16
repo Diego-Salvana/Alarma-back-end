@@ -1,9 +1,9 @@
 /* eslint-disable @typescript-eslint/consistent-type-assertions */
 import { Request, Response } from 'express';
 
-import { UserService } from '../../src/services';
-import { UserController } from '../../src/controllers';
-import { LoginResponse, ProfileResponse, Purpose, RequestExt } from '../../src/interfaces';
+import { UserService } from '../../../src/services';
+import { UserController } from '../../../src/controllers';
+import { LoginResponse, ProfileResponse, Purpose, RequestExt } from '../../../src/interfaces';
 
 describe('User Controller', () => {
   let userService: jest.Mocked<UserService>;
